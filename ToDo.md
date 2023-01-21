@@ -1,4 +1,4 @@
-### Self Study topics :
+# Self Study topics :
 ## * Variables
 ## * Conditional Statements
 ## * Functions
