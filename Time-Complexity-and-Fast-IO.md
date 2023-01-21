@@ -5,7 +5,7 @@ For example consider two different sorting algorithms, bubble and quick sort. [B
 
 A lot of you must have faced an issue by now where your code passes some of the test cases, and for some you get an error called TLE (Time Limit Exceeded). This is caused by non-efficient code. Every testcase comes with a time limit. Your code needs to produce an output for the given test case in that time limit for it to pass the case. If you encounter this error you need to make your code more efficient. Let us look at a sample code to understand complexities better.
 
-##Example
+## Example
 ``` cpp 
 int func(int n)
 {
