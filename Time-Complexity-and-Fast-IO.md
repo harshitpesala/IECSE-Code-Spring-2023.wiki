@@ -43,6 +43,7 @@ void bubbleSort(int arr[], int n)
         }                                   //line8
     }  
 }
+```
 Here n is the size of the array.
 
 Let us now compute the number of times a statement is executed for each call of the function.
