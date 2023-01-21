@@ -30,3 +30,16 @@ f(n) = 4n + 3
 We can see that the function is linear with respect to the input size n.
 
 Similarly now lets look at Bubble Sort:
+``` cpp 
+void bubbleSort(int arr[], int n)  
+{  
+    int i, j;                               //line1
+    for (i = 0; i < n-1; i++)               //line2
+    {                                       //line3
+        for (j = 0; j < n-i-1; j++)         //line4
+        {                                   //line5
+            if (arr[j] > arr[j+1])          //line6
+                swap(&arr[j], &arr[j+1]);   //line7
+        }                                   //line8
+    }  
+}
