@@ -69,3 +69,25 @@ This is when the algorithm runs in constant time, i.e doesn't depend on the size
  int mid;
  mid = (start + end)/2;
 ```
+## Ο(N2) or Quadratic Time
+This is when the runtime of the algorithm grows quadratically with respect to the size of the input. For example,
+``` cpp
+for(int i=0;i<n;i++)
+{
+    for(int j=0;j<n;j++)
+        cout << i+j << endl;
+}
+```
+## Ο(logN) or Logarithmic Time
+This is when the algorithm breaks down into two subproblems in each step. For example, the binary search algorithm follows Ο(log N) complexity.
+``` cpp 
+int binsearch(int arr[],int low,int high)
+{
+    int mid = (low + high)/2;
+    if(item == arr[mid])
+        return mid;
+    if(item > arr[mid])
+        return binsearch(arr,mid+1,high);
+    return binsearch(arr,low,mid-1);
+}
+```
