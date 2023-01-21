@@ -6,5 +6,5 @@
 
 ## Week 1
 * [stl](https://github.com/harshitpesala/IECSE-Code-Spring-2023/wiki/stl)
-* [Time Complexity and fast IO](https://github.com/harshitpesala/IECSE-Code-Spring-2023/wiki/time-complexity-and-fast-io)
+* [Time Complexity and Fast IO](https://github.com/harshitpesala/IECSE-Code-Spring-2023/wiki/time-complexity-and-fast-io)
 * 
