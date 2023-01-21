@@ -39,6 +39,7 @@ int main()
 ```
 
 Java eqivalent
+```java
 import java.util.*;
 public class Solution{
 	public static void main(String[] args){
@@ -49,7 +50,7 @@ public class Solution{
 		System.out.println("The length of the string "+str+" is "+len);
 	}
 }
-
+```
 
 # Inputting , Concatenating , Comparing Strings
 A major advantage of using string class instead of character array is that you don't need to know the size of the string while declaring it.
