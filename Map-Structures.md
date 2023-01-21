@@ -9,3 +9,8 @@ The following code creates a map where the keys are strings and the values are i
        m["harpsichord"] = 9;
        cout << m["banana"] << "\n"; // 3
 ```
+If the value of a key is requested but the map does not contain it, the key is automatically added to the map with a default value. For example, in the following code, the key ”iecse” with value 0 is added to the map.
+```cpp
+      map<string,int> m;
+      cout << m["iecse"] << "\n"; // 0
+```
