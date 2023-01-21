@@ -43,3 +43,28 @@ void bubbleSort(int arr[], int n)
         }                                   //line8
     }  
 }
+Here n is the size of the array.
+
+Let us now compute the number of times a statement is executed for each call of the function.
+
+Line 1 is a single statement and hence executes in one unit of time each.
+
+Line 2 has a for loop which executes another for loop. So for every execution of the first for loop, the second for loop is executed. The second for loop, at most will run n-1 times for each execution of the first for loop.
+
+The first for loop is executed n times. For each time the first for loop is executed, the second for loop, at most, is executed n-1 times.
+
+Thus the total runtime can be written as a function of the array size squared, i.e. n2.
+## Big O Notation
+Big O notation is used in Computer Science to describe the performance or complexity of an algorithm. Big O specifically describes the worst-case scenario, and can be used to describe the execution time required by an algorithm.
+
+We use the Big O notation for analyzing algorithms because it gives us an upper bound, and we are mostly concerned with the worst case scenarios.
+
+Let us look at the most common complexities to understand Big O better.
+## O(1) or Constant Time
+This is when the algorithm runs in constant time, i.e doesn't depend on the size of the input.
+``` cpp
+ int start = 10;
+ int end = 20;
+ int mid;
+ mid = (start + end)/2;
+```
