@@ -5,7 +5,7 @@
 * [ToDo](https://github.com/harshitpesala/IECSE-Code-Spring-2023/wiki/ToDo)
 
 ## Week 1
-* [stl](https://github.com/harshitpesala/IECSE-Code-Spring-2023/wiki/stl)
+* [Standard Template Library STL](https://github.com/harshitpesala/IECSE-Code-Spring-2023/wiki/Standard-Template-Library-STL)
 * [Time Complexity and Fast IO](https://github.com/harshitpesala/IECSE-Code-Spring-2023/wiki/time-complexity-and-fast-io)
 * [Map Structures](https://github.com/harshitpesala/IECSE-Code-Spring-2023/wiki/Map-Structures)
 * [Set Structures](https://github.com/harshitpesala/IECSE-Code-Spring-2023/wiki/Set-Structures)
