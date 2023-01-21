@@ -4,3 +4,13 @@ Thinking of an efficient algorithm to solve a problem is one of the hardest task
 For example consider two different sorting algorithms, bubble and quick sort. [Bubble Sort](https://www.geeksforgeeks.org/bubble-sort/) has a time complexity of O(N2) whereas [Quick Sort](https://www.geeksforgeeks.org/quick-sort/) has a complexity of O(NlogN). Thus, we conclude that quick sort is more efficient than bubble sort. We will get into Big O notation later in this tutorial.
 
 A lot of you must have faced an issue by now where your code passes some of the test cases, and for some you get an error called TLE (Time Limit Exceeded). This is caused by non-efficient code. Every testcase comes with a time limit. Your code needs to produce an output for the given test case in that time limit for it to pass the case. If you encounter this error you need to make your code more efficient. Let us look at a sample code to understand complexities better.
+
+##Example
+``` cpp int func(int n)
+{
+    int sum=0;              //line 1
+    for(int i=0;i<n;i++)    //line 2
+        sum += i;           //line 3
+    return sum;             //line 4
+}
+```
