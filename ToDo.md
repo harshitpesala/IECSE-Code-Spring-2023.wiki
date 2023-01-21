@@ -1,18 +1,18 @@
-# Self Study topics :
-## * Variables
-## * Conditional Statements
-## * Functions
-## * Operators
-## * Arrays
-## * Strings
-## * Searching
-## * Sorting
-### Resources :
-## w3schools
+## Self Study topics :
+### * Variables
+### * Conditional Statements
+### * Functions
+### * Operators
+### * Arrays
+### * Strings
+### * Searching
+### * Sorting
+## Resources :
+### w3schools
 
-## * [C++](https://www.w3schools.com/cpp/)
-## * [Python](https://www.w3schools.com/python/)
-## * [Java](https://www.w3schools.com/java/)
+### * [C++](https://www.w3schools.com/cpp/)
+### * [Python](https://www.w3schools.com/python/)
+### * [Java](https://www.w3schools.com/java/)
 Additional Resources (youtube) :
 [Python](https://www.youtube.com/watch?v=rfscVS0vtbw&list=PLWKjhJtqVAbnqBxcdjVGgT3uVR10bzTEB)
 [C++](https://www.youtube.com/watch?v=vLnPwxZdW4Y&t=13477s)
