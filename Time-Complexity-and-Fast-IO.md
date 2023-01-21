@@ -117,6 +117,7 @@ Most of you who use Java would be using the Scanner class for IO. It is easy to 
 There are a few workarounds, check them out:
 
 [Fast IO in Java for Competitive Programming](https://www.geeksforgeeks.org/fast-io-in-java-in-competitive-programming/)
+
 We would recommend you make a practice of using Fast IO methods. Sometimes it can happen that no warning is provided and you would be left wondering why your code is not working.
 ## Further Reading
 1. Chapter 1,3 of Introduction to Algorithms, Second Edition, by Thomas Cormen, Charles Leiserson, Ronald Rivest, Clifford Stein.
