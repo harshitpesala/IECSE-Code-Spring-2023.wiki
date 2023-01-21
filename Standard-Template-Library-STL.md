@@ -3,3 +3,14 @@ When you are taking part in a competition, creating functions/methods for certai
 > It is always suggested you understand how these are implemented without using STL, because if you ever face a problem where time is a constraint or requires a specific form of updation which STL do not have, you will have to code a program for it.
 
 
+# Imports
+
+Imports for C++ STL
+```cpp
+      #include<bits/stdc++.h>
+```
+
+
+
+
+
