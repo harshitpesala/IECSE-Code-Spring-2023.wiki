@@ -1,13 +1,13 @@
-## Self Study topics :
-### * Variables
-### * Conditional Statements
-### * Functions
-### * Operators
-### * Arrays
-### * Strings
-### * Searching
-### * Sorting
-## Resources :
+### Self Study topics :
+* Variables
+* Conditional Statements
+* Functions
+* Operators
+* Arrays
+* Strings
+* Searching
+* Sorting
+### Resources :
 ### w3schools
 
 ### * [C++](https://www.w3schools.com/cpp/)
