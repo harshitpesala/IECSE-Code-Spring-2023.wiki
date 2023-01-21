@@ -8,3 +8,4 @@
 * [stl](https://github.com/harshitpesala/IECSE-Code-Spring-2023/wiki/stl)
 * [Time Complexity and Fast IO](https://github.com/harshitpesala/IECSE-Code-Spring-2023/wiki/time-complexity-and-fast-io)
 * [Map Structures](https://github.com/harshitpesala/IECSE-Code-Spring-2023/wiki/Map-Structures)
+* [Set Structures](https://github.com/harshitpesala/IECSE-Code-Spring-2023/wiki/Set-Structures)
