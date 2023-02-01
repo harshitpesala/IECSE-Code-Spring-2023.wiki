@@ -12,3 +12,4 @@
 ## Week 2
 * [Basic Maths For CP](https://github.com/harshitpesala/IECSE-Code-Spring-2023/wiki/Basic-Maths-For-CP)
 * [Primality](https://github.com/harshitpesala/IECSE-Code-Spring-2023/wiki/Primality)
+* [Bit Manipulation](https://github.com/harshitpesala/IECSE-Code-Spring-2023/wiki/Bit-Manipulation)
