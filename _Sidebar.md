@@ -20,7 +20,7 @@
 * [Modular Arithmetic and Inverse](https://github.com/AryamannNingombam/IECSE-Code-Spring-2022/wiki/Modular-Arithmetic-and-Inverse)
 
 ## Week 4
-* [Two Pointers] 
-* [Binary Search]
-* [Greedy and Sorting]
+* [Two Pointers](https://github.com/harshitpesala/IECSE-Code-Spring-2023/wiki/Two-Pointer-Technique)
+* [Binary Search](https://github.com/harshitpesala/IECSE-Code-Spring-2023/wiki/Binary-Search)
+* [Greedy and Sorting](https://github.com/harshitpesala/IECSE-Code-Spring-2023/wiki/Greedy-Algorithms)
 
